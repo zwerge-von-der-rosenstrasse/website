@@ -15,9 +15,9 @@ Stand: 25.12.2026
 - [ ] **Aufsichtsbehörde im Impressum:** Mit Hannahs Erlaubnisbescheid (§ 11 TierSchG) abgleichen. Eingetragen ist: Landratsamt Neckar-Odenwald-Kreis, Fachdienst Veterinärwesen, St.-Rochus-Straße 12, 74722 Buchen.
 
 ## Aufräumen
-- [ ] IONOS: Den Vertrag „marketingRadar“ (0 €) kündigen. Die Domain ist zu INWX umgezogen.
-- [ ] INWX: Den Rechnungskontakt prüfen. Im Moment steht Hannah drin, Matthias zahlt.
-- [ ] INWX: Den Auth-Code im Kundenbereich löschen oder neu erzeugen. Er war in einem Screenshot zu sehen. Die Transfersperre ist aktiv.
+- [ ] IONOS: Den Vertrag „marketingRadar“ (0 €) kündigen, falls noch nicht erledigt. Die Domain ist zu INWX umgezogen.
+- [ ] INWX: Eine Zahlungsart hinterlegen oder rechtzeitig Guthaben aufladen, damit die Verlängerung im Dezember 2027 klappt.
+- Entschieden: Der Rechnungskontakt bei INWX bleibt Hannah (sie kann die Kosten absetzen). Der Auth-Code bleibt, die Transfersperre ist aktiv.
 
 ## Später, optional
 - [ ] Eigene Adresse kontakt@zwerge-von-der-rosenstrasse.de statt der web.de-Adresse, zum Beispiel über einen Weiterleitungsdienst.
