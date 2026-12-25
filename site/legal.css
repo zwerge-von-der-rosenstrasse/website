@@ -1,0 +1,21 @@
+@font-face{font-family:Figtree;font-weight:400;font-display:swap;src:url(fonts/figtree-400.woff2) format("woff2")}
+@font-face{font-family:Figtree;font-weight:600;font-display:swap;src:url(fonts/figtree-600.woff2) format("woff2")}
+@font-face{font-family:Figtree;font-weight:500;font-display:swap;src:url(fonts/figtree-500.woff2) format("woff2")}
+:root{color-scheme:light dark;--bg:light-dark(#fafaf9,#161413);--card:light-dark(#fff,#211e1c);--ink:light-dark(#1d1a18,#f2ece8);--soft:light-dark(#6f6863,#aaa19b);--line:light-dark(#efebe8,#2f2a27);--cocoa:light-dark(#93603c,#d39a73)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 16px/1.65 Figtree,system-ui,sans-serif}
+header,footer{max-width:820px;margin:0 auto;padding:20px max(5vw,16px);display:flex;align-items:center;justify-content:space-between;gap:16px}
+header img{height:40px;width:auto}
+@media (prefers-color-scheme:dark){header img{filter:invert(1) brightness(.95)}}
+a{color:var(--cocoa)}
+.back{text-decoration:none;font-size:15px}
+main{max-width:820px;margin:0 auto 24px;padding:clamp(24px,4vw,48px);background:var(--card);border:1px solid var(--line);border-radius:24px}
+h1{font-size:clamp(30px,4vw,42px);font-weight:500;letter-spacing:-.02em;line-height:1.1;margin:0 0 24px}
+h2{font-size:19px;font-weight:600;margin:32px 0 8px}
+p,ul{margin:0 0 12px}
+ul{padding-left:20px}
+.lead{color:var(--soft);font-size:17px}
+.small{color:var(--soft);font-size:14px;margin-top:32px}
+.todo{background:#fff4cc;color:#1d1a18;border-radius:4px;padding:0 4px}
+footer{justify-content:center;gap:24px;font-size:15px;color:var(--soft)}
+footer a{color:var(--soft);text-decoration:none}
