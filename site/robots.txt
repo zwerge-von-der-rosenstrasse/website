@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://zwerge-von-der-rosenstrasse.de/sitemap.xml

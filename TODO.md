@@ -14,8 +14,14 @@ Stand: 25.12.2026
   - Matthias verwaltet Hosting und Domain für Hannah: Braucht es zwischen beiden einen einfachen Vertrag zur Auftragsverarbeitung?
 - [ ] **Aufsichtsbehörde im Impressum:** Mit Hannahs Erlaubnisbescheid (§ 11 TierSchG) abgleichen. Eingetragen ist: Landratsamt Neckar-Odenwald-Kreis, Fachdienst Veterinärwesen, St.-Rochus-Straße 12, 74722 Buchen.
 
+## Sichtbarkeit bei Google
+- [ ] Google Search Console einrichten: die Domain per TXT-Eintrag bei INWX bestätigen und `https://zwerge-von-der-rosenstrasse.de/sitemap.xml` einreichen.
+- [ ] Website-Link in die Instagram-Bio setzen.
+- [ ] Beim Zuchtverband VRZ-DHS prüfen, ob es eine Züchterliste mit Link auf die Website gibt.
+- [ ] Optional: ein Google-Unternehmensprofil. Abwägen, weil darin die Privatadresse sichtbar sein kann (Adresse ausblenden ist möglich).
+
 ## Aufräumen
-- [ ] IONOS: Den Vertrag „marketingRadar“ (0 €) kündigen, falls noch nicht erledigt. Die Domain ist zu INWX umgezogen.
+- Erledigt am 25.12.2026: IONOS-Vertrag „marketingRadar“ gekündigt.
 - [ ] INWX: Eine Zahlungsart hinterlegen oder rechtzeitig Guthaben aufladen, damit die Verlängerung im Dezember 2027 klappt.
 - Entschieden: Der Rechnungskontakt bei INWX bleibt Hannah (sie kann die Kosten absetzen). Der Auth-Code bleibt, die Transfersperre ist aktiv.
 
