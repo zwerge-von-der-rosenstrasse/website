@@ -1,0 +1,8 @@
+{
+  // Cloudflare Workers: liefert den Ordner site/ als statische Website aus
+  "name": "zwerge-von-der-rosenstrasse",
+  "compatibility_date": "2026-12-01",
+  "assets": {
+    "directory": "./site"
+  }
+}
